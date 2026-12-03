@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="om">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123d31">
+<title>SIIN Management System</title>
+<style>
+:root{--g:#123d31;--g2:#21634c;--mint:#eaf3ed;--bg:#f4f7f5;--ink:#1b2922;--muted:#708078;--line:#e2eae5;--red:#b54747}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px system-ui,-apple-system,Segoe UI,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.app{display:flex;min-height:100vh}.side{width:238px;background:var(--g);color:#fff;padding:20px 13px;display:flex;flex-direction:column;gap:18px}.brand{display:flex;align-items:center;gap:11px;padding:4px 8px 18px;border-bottom:1px solid #ffffff2b}.logo{width:42px;height:42px;border-radius:13px;background:#fff;color:var(--g);display:grid;place-items:center;font-weight:900;font-size:23px}.brand b{font-size:17px;letter-spacing:1px}.brand small{display:block;color:#c4d9cf}.nav{display:grid;gap:5px}.nav button{border:0;background:none;color:#dce9e2;text-align:left;padding:12px;border-radius:9px}.nav button.active,.nav button:hover{background:#ffffff22;color:white}.nav span{display:inline-block;width:26px}.side small{margin-top:auto;color:#b8d1c4;padding:8px}.main{flex:1;min-width:0}.top{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 25px;position:sticky;top:0;z-index:2}.top h1{font-size:18px;margin:0}.topright{display:flex;gap:8px}.content{max-width:1400px;margin:auto;padding:24px}.welcome{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px}.welcome h2{margin:0 0 4px;font-size:23px}.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:16px 0}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:0 2px 8px #123d3108}.card label{color:var(--muted);font-size:12px}.amount{font-size:24px;font-weight:750;margin:9px 0 2px}.positive{color:#218052}.negative{color:var(--red)}.grid2{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}.panel{margin-bottom:14px;min-width:0}.panel h3{margin:0 0 14px;font-size:15px}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}.sectionhead h2{margin:0;font-size:21px}.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 12px;color:var(--ink)}.btn.primary{background:var(--g2);border-color:var(--g2);color:white}.btn.danger{color:var(--red)}.actions{display:flex;gap:7px;flex-wrap:wrap}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:560px}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted);font-weight:600;background:#fbfcfb}.empty{text-align:center;color:var(--muted);padding:25px}.hidden{display:none!important}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:5px}.field input,.field select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}.modal{position:fixed;inset:0;background:#10251dcc;display:grid;place-items:center;padding:15px;z-index:5}.modalbox{background:white;border-radius:15px;padding:20px;width:min(520px,100%);max-height:90vh;overflow:auto}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.modalhead h3{margin:0}.tag{background:var(--mint);color:var(--g2);padding:4px 8px;border-radius:20px;font-size:11px}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.note{font-size:12px;color:var(--muted);line-height:1.5}.chartbar{height:10px;background:var(--mint);border-radius:10px;overflow:hidden;margin:9px 0}.chartbar i{display:block;height:100%;background:var(--g2);border-radius:10px}.mobilemenu{display:none}
+@media(max-width:850px){.side{width:70px;padding:15px 8px}.brand{justify-content:center;padding:0 0 15px}.brand .brandtext,.nav .navtext,.side small{display:none}.nav button{text-align:center;padding:13px 4px}.nav span{width:auto;font-size:18px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.content{padding:17px}.top{padding:0 15px}}
+@media(max-width:520px){.cards{gap:8px}.card{padding:12px}.amount{font-size:19px}.welcome{align-items:flex-start;flex-direction:column}.formgrid{grid-template-columns:1fr}.top h1{font-size:15px}}
+@media print{.side,.top,.actions,.btn,.toolbar{display:none!important}.content{padding:0}.panel,.card{box-shadow:none;break-inside:avoid}body{background:white}}
+
+/* SIIN premium visual identity */
+:root{--g:#102f27;--g2:#1b6249;--mint:#eaf4ee;--bg:#f4f7f5;--ink:#17251e;--muted:#738078;--line:#e4ebe6}
+body{background:#f3f6f4;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.app{background:linear-gradient(145deg,#f7faf8,#eef4f0)}
+.side{background:linear-gradient(165deg,#0b2d24,#164b38 58%,#123b2f);box-shadow:8px 0 30px #102f2712}
+.logo{border-radius:14px;box-shadow:0 8px 20px #061d162c;font-size:24px}
+.brand b{letter-spacing:2px;font-size:18px}.brand small{letter-spacing:.35px;font-size:11px}
+.nav{gap:7px}.nav button{font-size:13px;font-weight:600;transition:background .18s,transform .18s}
+.nav button:hover{transform:translateX(2px);background:#ffffff19}
+.nav button.active{background:linear-gradient(90deg,#ffffff2c,#ffffff10);box-shadow:inset 3px 0 #a9d9bd;color:#fff}
+.top{background:#ffffffed;box-shadow:0 4px 22px #153d2b08;backdrop-filter:blur(12px)}
+.top h1{font-size:19px;font-weight:760;letter-spacing:-.45px}.content{padding-top:28px}
+.welcome h2,.sectionhead h2{font-weight:780;letter-spacing:-.7px}
+.card,.panel{border:1px solid #e4ece6;border-radius:16px;background:#fff;box-shadow:0 5px 22px #163e2b08;transition:transform .18s,box-shadow .18s}
+.card{position:relative;overflow:hidden;padding:19px}
+.card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,#80b99a,#2d7657)}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 26px #163e2b12}
+.card label{font-size:12px;font-weight:700;letter-spacing:.25px;color:#718078}
+.amount{font-size:26px;font-weight:800;letter-spacing:-.9px;font-variant-numeric:tabular-nums}
+.panel{padding:20px}.panel h3{font-size:15px;font-weight:760;letter-spacing:-.25px}
+.btn{border:1px solid #dfe8e2;border-radius:10px;padding:10px 14px;font-weight:650;transition:all .16s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 5px 13px #143b2914}
+.btn.primary{background:linear-gradient(135deg,#237653,#124a37);border-color:#1b6249;box-shadow:0 5px 14px #14513924}
+.btn.primary:hover{filter:brightness(1.06)}
+.tag{font-weight:750;letter-spacing:.2px;padding:5px 10px}
+th{font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:#718078;background:#f7faf8}
+td{font-size:13px}tr:hover td{background:#fbfdfb}
+.field label{font-weight:650}.field input,.field select{border-radius:10px;padding:11px 12px}
+.field input:focus,.field select:focus{outline:none;border-color:#3b8a67;box-shadow:0 0 0 3px #3b8a671c}
+.modalbox{border-radius:18px;box-shadow:0 24px 80px #061b1470}
+.modalhead h3{font-size:18px;font-weight:780}
+.chartbar{height:11px;background:#edf4ef;border-radius:20px}.chartbar i{background:linear-gradient(90deg,#2c805d,#86bd9b)}
+.empty{padding:32px 15px;font-size:13px}.note{line-height:1.65}
+@media(max-width:850px){.content{padding:19px 16px}.card{padding:15px}.panel{padding:16px}}
+@media(max-width:520px){.top{height:62px}.amount{font-size:21px}.welcome h2{font-size:20px}}
+
+
+/* SIIN Executive Edition — refined visual system */
+:root{
+  --g:#0b2d24;--g2:#176247;--mint:#e9f5ee;--bg:#f2f6f3;
+  --ink:#172820;--muted:#728078;--line:#e2ebe5;--gold:#c8a45b;
+}
+body{background:#f2f6f3;color:var(--ink);font-feature-settings:"ss01" on}
+.app{background:radial-gradient(ellipse at 88% 0%,#e3f0e8 0%,transparent 34%),#f3f7f4}
+.side{width:260px;padding:25px 15px;background:linear-gradient(155deg,#09291f 0%,#104432 55%,#0b3025 100%);box-shadow:10px 0 35px #0a30231a}
+.brand{padding:3px 9px 22px;gap:13px}
+.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#fff,#dcece2);color:#103b2c;font-size:25px;box-shadow:0 8px 22px #0003}
+.brand b{font-size:19px;letter-spacing:2.4px}
+.brand small{font-size:10px;letter-spacing:1.15px;text-transform:uppercase;color:#b8d6c6}
+.nav{gap:6px}
+.nav button{padding:13px 14px;border-radius:11px;color:#c9ddd2;font-size:13px;letter-spacing:.1px}
+.nav button span{width:29px;font-size:16px}
+.nav button.active{background:linear-gradient(100deg,#ffffff29,#ffffff0c);box-shadow:inset 3px 0 #d3b778,0 5px 15px #001b1220;color:#fff}
+.nav button:hover{background:#ffffff18}
+.side small{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#9dbdac}
+.top{height:76px;padding:0 30px;background:#ffffffed;border-bottom:1px solid #e7eee9;box-shadow:0 5px 24px #193c2b08}
+.top h1{font-size:20px;letter-spacing:-.65px;font-weight:800}
+.topright{gap:10px}
+.content{max-width:1500px;padding:30px 32px}
+.welcome{padding:22px 24px;border-radius:18px;background:linear-gradient(115deg,#103e2e 0%,#1e694b 65%,#347c59 100%);color:#fff;box-shadow:0 12px 28px #174b3526;position:relative;overflow:hidden;margin-bottom:23px}
+.welcome:after{content:"S";position:absolute;right:32px;top:-43px;font-size:180px;line-height:1;font-weight:900;color:#ffffff0c;pointer-events:none}
+.welcome h2{font-size:25px;letter-spacing:-.8px;margin:0 0 7px}
+.welcome .muted{color:#d0e3d8}
+.welcome .tag{background:#ffffff1c;color:#fff;border:1px solid #ffffff30;position:relative;z-index:1}
+.sectionhead{margin:23px 0 14px}
+.sectionhead h2{font-size:17px;letter-spacing:-.35px;font-weight:800}
+.cards{gap:16px;margin:14px 0 20px}
+.card{border:1px solid #e5ece7;border-radius:17px;padding:20px;background:linear-gradient(150deg,#fff 0%,#fbfdfb 100%);box-shadow:0 7px 24px #153d2a09;min-height:112px}
+.card:before{width:4px;background:linear-gradient(180deg,#c8a45b,#3b8a65)}
+.card label{font-size:11px;text-transform:uppercase;letter-spacing:.75px;font-weight:750;color:#78867e}
+.amount{font-size:27px;font-weight:820;letter-spacing:-1px;margin:12px 0 0}
+.positive{color:#16724d}.negative{color:#b64c4c}
+.grid2{gap:17px}
+.panel{padding:21px;border:1px solid #e5ece7;border-radius:17px;box-shadow:0 7px 25px #153d2a08}
+.panel h3{font-size:14px;letter-spacing:.2px;text-transform:uppercase;color:#52665b}
+.btn{padding:10px 14px;border-radius:10px;font-size:12px;font-weight:750}
+.btn.primary{background:linear-gradient(135deg,#1c714e,#0f4b36);border:0;box-shadow:0 6px 15px #15583c26}
+.btn.primary:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.btn:not(.primary):hover{border-color:#9ab9a5;background:#f7fbf8}
+table{border-spacing:0}
+th{background:#f4f8f5;color:#718078;font-size:10px;letter-spacing:.8px;padding:13px 11px}
+td{padding:13px 11px;border-bottom:1px solid #edf1ee}
+tbody tr:hover td{background:#f8fbf9}
+.tag{border-radius:30px;background:#eaf4ee;color:#1b6848}
+.chartbar{height:12px;border-radius:30px;background:#edf3ef;margin:11px 0 16px}
+.chartbar i{border-radius:30px;background:linear-gradient(90deg,#1c6a49,#80b995)}
+.field input,.field select{border:1px solid #dce7df;border-radius:11px;padding:12px}
+.field input:focus,.field select:focus{outline:0;border-color:#3b8a67;box-shadow:0 0 0 4px #3b8a6718}
+.modalbox{border-radius:20px;padding:24px}
+.empty{background:#f8fbf9;border-radius:12px;margin:8px 0}
+.note{color:#7b8981}
+@media(max-width:850px){
+ .side{width:74px;padding:17px 8px}.content{padding:18px 15px}
+ .top{height:66px;padding:0 16px}.welcome{padding:18px}
+ .welcome:after{right:5px;font-size:130px}
+}
+@media(max-width:520px){
+ .cards{gap:9px}.card{padding:13px;min-height:96px;border-radius:13px}
+ .amount{font-size:20px}.card label{font-size:9px;letter-spacing:.4px}
+ .welcome h2{font-size:20px}.welcome{border-radius:14px}
+}
+
+</style></head>
+<body>
+<div class="app">
+<aside class="side"><div class="brand"><div class="logo">S</div><div class="brandtext"><b>SIIN</b><small>Management System</small></div></div>
+<nav class="nav" id="nav">
+<button class="active" data-page="dashboard"><span>▦</span><i class="navtext" data-i18n="dashboard">Dashboard</i></button>
+<button data-page="sales"><span>↗</span><i class="navtext" data-i18n="sales">Gurgurtaa</i></button>
+<button data-page="expenses"><span>↘</span><i class="navtext" data-i18n="expenses">Baasii</i></button>
+<button data-page="production"><span>⚙</span><i class="navtext" data-i18n="production">Oomisha</i></button>
+<button data-page="recipes"><span>☷</span><i class="navtext">Recipe</i></button>
+<button data-page="inventory"><span>▤</span><i class="navtext" data-i18n="inventory">Kuusaa</i></button>
+<button data-page="debts"><span>⇄</span><i class="navtext" data-i18n="debts">Liqii</i></button>
+<button data-page="customers"><span>♙</span><i class="navtext" data-i18n="customers">Maamiltoota</i></button>
+<button data-page="suppliers"><span>♧</span><i class="navtext" data-i18n="suppliers">Dhiyeessitoota</i></button>
+<button data-page="employees"><span>♟</span><i class="navtext">Hojjettoota</i></button>
+<button data-page="analytics"><span>▧</span><i class="navtext">Profit Analysis</i></button>
+<button data-page="reports"><span>▥</span><i class="navtext" data-i18n="reports">Gabaasa</i></button>
+<button data-page="settings"><span>⚙</span><i class="navtext" data-i18n="settings">Qindaa'ina</i></button>
+</nav><small>© SIIN Business</small></aside>
+<main class="main"><header class="top"><h1 id="pagetitle">Dashboard</h1><div class="topright"><select class="btn" id="language" aria-label="Language"><option value="om">Afaan Oromo</option><option value="en">English</option></select><button class="btn" onclick="backup()">Backup</button></div></header>
+<div class="content" id="content"></div></main></div>
+<div class="modal hidden" id="modal"><div class="modalbox"><div class="modalhead"><h3 id="modalTitle">Add record</h3><button class="btn" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+<input type="file" id="restoreFile" accept="application/json" class="hidden">
+<script>
+const $=s=>document.querySelector(s), money=n=>(Number(n)||0).toLocaleString('en-US',{maximumFractionDigits:2})+' ETB';
+let db=JSON.parse(localStorage.getItem('siin_db')||'null')||{};
+['sales','expenses','production','inventory','debts','customers','suppliers','recipes','employees'].forEach(k=>{if(!Array.isArray(db[k]))db[k]=[]});
+let lang=localStorage.getItem('siin_lang')||'om',page='dashboard';
+const words={
+om:{dashboard:'Dashboard',sales:'Gurgurtaa',expenses:'Baasii',production:'Oomisha',inventory:'Kuusaa',debts:'Liqii',customers:'Maamiltoota',suppliers:'Dhiyeessitoota',reports:'Gabaasa',settings:"Qindaa'ina",income:'Galii waliigalaa',cost:'Baasii waliigalaa',profit:'Profit',cash:'Maallaqa harka jiru',recent:'Sochii dhiyoo',add:'Dabaluu',date:'Guyyaa',name:'Maqaa',amount:'Maallaqa',qty:'Baay’ina',note:'Ibsa',save:'Olkaa’i',cancel:'Dhiisi',type:'Gosa',owed:'Liqii namarra qabu',owing:'Liqii ani qabu',balance:'Hafe',paid:'Kaffalame',due:'Guyyaa kaffaltii',product:'Maqaa meeshaa',liters:'Liitira',unit:'Safartuu',stock:'Baay’ina kuusaa',price:'Gatii',phone:'Bilbila',address:'Teessoo',empty:'Galmeen hin jiru',reportsText:'Gabaasa kana PDF maxxansuu ykn Excel/CSV buufachuu dandeessa.',backup:'Backup fudhadhu',restore:'Backup deebisi',export:'Excel / CSV buusi',print:'PDF / Print',delete:'Haqi',search:'Barbaadi',customer:'Maamila',supplier:'Dhiyeessaa',productionCost:'Baasii oomishaa',overview:'Cuunfaa hojii SIIN',recipes:'Recipe / Ingredients',employees:'Hojjettoota',analytics:'Qorannoo bu’aa',minStock:'Kuusaa xiqqaa',lowStock:'Meeshaan dhumaa jira',batchLiters:'Liitira batch',ingredient:'Wantoota makaa',unitCost:'Gatii safartuu',totalCost:'Baasii waliigalaa',salary:'Mindaa',role:'Gahee hojii',month:'Ji’a',estimated:'Tilmaama baasii',pay:'Kaffaltii galchi',overdue:'Kaffaltiin darbe' },
+en:{dashboard:'Dashboard',sales:'Sales',expenses:'Expenses',production:'Production',inventory:'Inventory',debts:'Debts',customers:'Customers',suppliers:'Suppliers',reports:'Reports',settings:'Settings',income:'Total income',cost:'Total expenses',profit:'Net profit',cash:'Cash balance',recent:'Recent activity',add:'Add new',date:'Date',name:'Name',amount:'Amount',qty:'Quantity',note:'Description',save:'Save',cancel:'Cancel',type:'Type',owed:'Owed to me',owing:'I owe',balance:'Remaining',paid:'Paid',due:'Due date',product:'Product name',liters:'Litres',unit:'Unit',stock:'Stock quantity',price:'Price',phone:'Phone',address:'Address',empty:'No records yet',reportsText:'Print this report as PDF or download Excel-compatible CSV.',backup:'Create backup',restore:'Restore backup',export:'Download Excel / CSV',print:'PDF / Print',delete:'Delete',search:'Search',customer:'Customer',supplier:'Supplier',productionCost:'Production cost',overview:'SIIN business overview',recipes:'Recipes / Ingredients',employees:'Employees',analytics:'Profit analysis',minStock:'Minimum stock',lowStock:'Low stock alert',batchLiters:'Batch litres',ingredient:'Ingredient',unitCost:'Unit cost',totalCost:'Total cost',salary:'Salary',role:'Role',month:'Month',estimated:'Estimated cost',pay:'Record payment',overdue:'Overdue'}
+};
+const t=k=>words[lang][k]||k;const save=()=>localStorage.setItem('siin_db',JSON.stringify(db));
+const sum=(arr,key='amount')=>arr.reduce((s,x)=>s+(+x[key]||0),0);
+function title(k){return t(k)}
+function go(p){page=p;document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$('#pagetitle').textContent=title(p);render()}
+$('#nav').addEventListener('click',e=>{let b=e.target.closest('button[data-page]');if(b)go(b.dataset.page)});
+$('#language').value=lang;$('#language').onchange=e=>{lang=e.target.value;localStorage.setItem('siin_lang',lang);go(page)};
+function table(rows,cols){if(!rows.length)return `<div class="empty">${t('empty')}</div>`;return `<div class="tablewrap"><table><thead><tr>${cols.map(c=>`<th>${c[1]}</th>`).join('')}<th></th></tr></thead><tbody>${rows.map(r=>`<tr>${cols.map(c=>`<td>${c[2]?c[2](r):esc(r[c[0]]??'')}</td>`).join('')}<td><button class="btn danger" onclick="del('${r._type}', '${r.id}')">${t('delete')}</button></td></tr>`).join('')}</tbody></table></div>`}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function section(key,cols,fields){return `<div class="sectionhead"><h2>${title(key)}</h2><button class="btn primary" onclick="openForm('${key}')">＋ ${t('add')}</button></div><div class="panel">${table(db[key].map(r=>({...r,_type:key})),cols)}</div>`}
+function render(){let el=$('#content'),income=sum(db.sales),expenses=sum(db.expenses)+sum(db.production),profit=income-expenses;
+if(page==='dashboard'){let today=new Date().toLocaleDateString('en-CA');let dailyIncome=sum(db.sales.filter(x=>x.date===today));let dailyExpenses=sum(db.expenses.filter(x=>x.date===today))+sum(db.production.filter(x=>x.date===today));let dailyProfit=dailyIncome-dailyExpenses;let max=Math.max(income,expenses,1);el.innerHTML=`<div class="welcome"><div><h2>${t('overview')}</h2><div class="muted">SIIN Detergent · ${new Date().toLocaleDateString()}</div></div><span class="tag">ETB · ${lang.toUpperCase()}</span></div><div class="sectionhead"><h2>${lang==='om'?'Kan guyyaa har’aa':'Today'}</h2><span class="tag">${today}</span></div><div class="cards"><div class="card"><label>${lang==='om'?'Galii guyyaa har’aa':'Daily income'}</label><div class="amount positive">${money(dailyIncome)}</div></div><div class="card"><label>${lang==='om'?'Baasii guyyaa har’aa':'Daily expenses'}</label><div class="amount negative">${money(dailyExpenses)}</div></div><div class="card"><label>${lang==='om'?'Profit guyyaa har’aa':'Daily profit'}</label><div class="amount ${dailyProfit>=0?'positive':'negative'}">${money(dailyProfit)}</div></div></div><div class="sectionhead"><h2>${lang==='om'?'Walii gala hanga ammaatti':'All-time totals'}</h2></div><div class="cards"><div class="card"><label>${t('income')}</label><div class="amount positive">${money(income)}</div></div><div class="card"><label>${t('cost')}</label><div class="amount negative">${money(expenses)}</div></div><div class="card"><label>${t('profit')}</label><div class="amount ${profit>=0?'positive':'negative'}">${money(profit)}</div></div><div class="card"><label>${t('cash')}</label><div class="amount">${money(profit)}</div></div></div><div class="grid2"><div class="panel"><h3>${t('recent')}</h3>${table([...db.sales.map(x=>({...x,kind:'Sale'})),...db.expenses.map(x=>({...x,kind:'Expense'}))].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,8).map(x=>({...x,_type:x.kind==='Sale'?'sales':'expenses'})),[['date',t('date')],['kind',t('type')],['name',t('name')],['amount',t('amount'),r=>money(r.amount)]])}</div><div class="panel"><h3>${t('overview')}</h3><label>${t('income')}</label><div class="chartbar"><i style="width:${income/max*100}%"></i></div><label>${t('cost')}</label><div class="chartbar"><i style="width:${expenses/max*100}%"></i></div><p class="note">Your business records are stored in this browser. Use Backup regularly to protect your data.</p></div></div>`}
+else if(page==='sales')el.innerHTML=section('sales',[['date',t('date')],['name',t('customer')],['qty',t('liters')],['amount',t('amount'),r=>money(r.amount)],['note',t('note')]]);
+else if(page==='expenses')el.innerHTML=section('expenses',[['date',t('date')],['name',t('type')],['amount',t('amount'),r=>money(r.amount)],['note',t('note')]]);
+else if(page==='production')el.innerHTML=section('production',[['date',t('date')],['name',t('product')],['qty',t('liters')],['amount',t('productionCost'),r=>money(r.amount)],['note',t('note')]]);
+else if(page==='inventory'){let low=db.inventory.filter(x=>Number(x.qty||0)<=Number(x.minStock||0));el.innerHTML=(low.length?`<div class="panel"><h3 class="negative">⚠ ${t('lowStock')} (${low.length})</h3><p>${low.map(x=>esc(x.name)+' ('+esc(x.qty)+' '+esc(x.unit||'')+')').join(' · ')}</p></div>`:'')+section('inventory',[['name',t('product')],['qty',t('stock')],['unit',t('unit')],['minStock',t('minStock')],['price',t('price'),r=>money(r.price)],['adjust',lang==='om'?'Kuusaa sirreessi':'Adjust stock',r=>`<button class="btn" onclick="stockAdjust('${r.id}')">±</button>`]]);}
+else if(page==='recipes'){let rc=sum(db.recipes.map(x=>({amount:(+x.qty||0)*(+x.unitCost||0)}))),liters=Math.max(0,...db.recipes.map(x=>+x.batchLiters||0));el.innerHTML=`<div class="cards"><div class="card"><label>${t('totalCost')}</label><div class="amount">${money(rc)}</div></div><div class="card"><label>${lang==='om'?'Baasii liitira tokkoo':'Estimated cost per litre'}</label><div class="amount">${money(liters?rc/liters:0)}</div></div></div>`+section('recipes',[['name',t('ingredient')],['qty',t('qty')],['unit',t('unit')],['unitCost',t('unitCost'),r=>money(r.unitCost)],['total',t('totalCost'),r=>money((+r.qty||0)*(+r.unitCost||0))],['batchLiters',t('batchLiters')]]);}
+else if(page==='employees')el.innerHTML=section('employees',[['name',t('name')],['role',t('role')],['phone',t('phone')],['salary',t('salary'),r=>money(r.salary)],['note',t('note')]]);
+else if(page==='analytics'){let m=new Date().toISOString().slice(0,7),ms=db.sales.filter(x=>(x.date||'').startsWith(m)),me=db.expenses.filter(x=>(x.date||'').startsWith(m)),mp=db.production.filter(x=>(x.date||'').startsWith(m));let mi=sum(ms),mc=sum(me)+sum(mp),pr=mi-mc;el.innerHTML=`<div class="sectionhead"><h2>${t('analytics')}</h2><input class="btn" type="month" id="analysisMonth" value="${m}" onchange="renderAnalysis(this.value)"></div><div class="cards"><div class="card"><label>${t('income')}</label><div class="amount positive">${money(mi)}</div></div><div class="card"><label>${t('cost')}</label><div class="amount negative">${money(mc)}</div></div><div class="card"><label>${t('profit')}</label><div class="amount ${pr>=0?'positive':'negative'}">${money(pr)}</div></div><div class="card"><label>Profit margin</label><div class="amount">${mi?((pr/mi)*100).toFixed(1):'0.0'}%</div></div></div><div class="panel"><h3>${lang==='om'?'Qorannoo ji’aa':'Monthly breakdown'}</h3><p>Sales: ${ms.length} · Expenses: ${me.length} · Production batches: ${mp.length}</p><p class="note">${lang==='om'?'Bu’aan = Gurgurtaa − (Baasii + Baasii oomishaa). Liqiin bu’aa keessatti hin makamu.':'Profit = Sales − (Expenses + Production costs). Debts are excluded from profit.'}</p></div>`;} 
+else if(page==='debts'){let overdue=db.debts.filter(x=>x.balance>0&&x.due&&x.due<new Date().toISOString().slice(0,10));el.innerHTML=`${overdue.length?`<div class="panel"><h3 class="negative">⚠ ${t('overdue')}: ${overdue.length}</h3><p>${overdue.map(x=>esc(x.name)+' · '+money(x.balance)).join(' | ')}</p></div>`:''}<div class="sectionhead"><h2>${t('debts')}</h2><button class="btn primary" onclick="openForm('debts')">＋ ${t('add')}</button></div><div class="cards"><div class="card"><label>${t('owed')}</label><div class="amount positive">${money(sum(db.debts.filter(x=>x.kind==='owed'),'balance'))}</div></div><div class="card"><label>${t('owing')}</label><div class="amount negative">${money(sum(db.debts.filter(x=>x.kind==='owing'),'balance'))}</div></div></div><div class="panel">${table(db.debts.map(r=>({...r,_type:'debts'})),[['kind',t('type'),r=>r.kind==='owed'?t('owed'):t('owing')],['name',t('name')],['amount',t('amount'),r=>money(r.amount)],['paid',t('paid'),r=>money(r.paid)],['balance',t('balance'),r=>money(r.balance)],['due',t('due')],['payment',t('pay'),r=>`<button class="btn" onclick="payDebt('${r.id}')">＋</button>`]])}</div>`;}
+else if(page==='customers'||page==='suppliers'){let key=page;el.innerHTML=section(key,[['name',t('name')],['phone',t('phone')],['address',t('address')],['note',t('note')]])}
+else if(page==='reports')el.innerHTML=`<div class="sectionhead"><h2>${t('reports')}</h2><div class="actions"><button class="btn" onclick="exportCSV()">${t('export')}</button><button class="btn primary" onclick="window.print()">${t('print')}</button></div></div><div class="cards"><div class="card"><label>${t('income')}</label><div class="amount positive">${money(income)}</div></div><div class="card"><label>${t('cost')}</label><div class="amount negative">${money(expenses)}</div></div><div class="card"><label>${t('profit')}</label><div class="amount">${money(profit)}</div></div></div><div class="panel"><h3>${t('reports')}</h3><p class="muted">${t('reportsText')}</p><p>Sales: ${db.sales.length} · Expenses: ${db.expenses.length} · Production batches: ${db.production.length}</p><p><b>${lang==='om'?'Ji’a kana':'This month'}:</b> ${money(sum(db.sales.filter(x=>(x.date||'').startsWith(new Date().toISOString().slice(0,7)))))} ${lang==='om'?'galii':'income'} · ${money(sum(db.expenses.filter(x=>(x.date||'').startsWith(new Date().toISOString().slice(0,7))))+sum(db.production.filter(x=>(x.date||'').startsWith(new Date().toISOString().slice(0,7)))))} ${lang==='om'?'baasii':'cost'}</p></div>`;
+else if(page==='settings')el.innerHTML=`<div class="sectionhead"><h2>${t('settings')}</h2></div><div class="panel"><h3>${t('backup')}</h3><p class="muted">Download a JSON copy of all SIIN records, or restore a previous copy on this browser.</p><div class="toolbar"><button class="btn primary" onclick="backup()">${t('backup')}</button><button class="btn" onclick="$('#restoreFile').click()">${t('restore')}</button></div><hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><h3>Data & privacy</h3><p class="note">This starter version stores data locally in this browser on this device. It does not yet sync between devices or provide online account login. Keep backup files in a safe place.</p></div>`;
+}
+function openForm(key){let fields={sales:[['date',t('date'),'date'],['name',t('customer'),'text'],['qty',t('liters'),'number'],['amount',t('amount'),'number'],['note',t('note'),'text']],expenses:[['date',t('date'),'date'],['name',t('type'),'text'],['amount',t('amount'),'number'],['note',t('note'),'text']],production:[['date',t('date'),'date'],['name',t('product'),'text'],['qty',t('liters'),'number'],['amount',t('productionCost'),'number'],['note',t('note'),'text']],inventory:[['name',t('product'),'text'],['qty',t('stock'),'number'],['unit',t('unit'),'text'],['minStock',t('minStock'),'number'],['price',t('price'),'number']],recipes:[['name',t('ingredient'),'text'],['qty',t('qty'),'number'],['unit',t('unit'),'text'],['unitCost',t('unitCost'),'number'],['batchLiters',t('batchLiters'),'number']],employees:[['name',t('name'),'text'],['role',t('role'),'text'],['phone',t('phone'),'tel'],['salary',t('salary'),'number'],['note',t('note'),'text']],debts:[['kind',t('type'),'select'],['name',t('name'),'text'],['amount',t('amount'),'number'],['paid',t('paid'),'number'],['due',t('due'),'date'],['note',t('note'),'text']],customers:[['name',t('name'),'text'],['phone',t('phone'),'tel'],['address',t('address'),'text'],['note',t('note'),'text']],suppliers:[['name',t('name'),'text'],['phone',t('phone'),'tel'],['address',t('address'),'text'],['note',t('note'),'text']]};
+$('#modalTitle').textContent=t(key)+' · '+t('add');$('#modalBody').innerHTML=`<form id="recordForm"><div class="formgrid">${fields[key].map(([id,label,type])=>`<div class="field"><label>${label}</label>${type==='select'?`<select name="${id}"><option value="owed">${t('owed')}</option><option value="owing">${t('owing')}</option></select>`:`<input name="${id}" type="${type}" ${type==='date'?'value="'+new Date().toISOString().slice(0,10)+'"':''} ${type==='number'?'min="0" step="0.01"':''} ${['name','amount'].includes(id)?'required':''}>`}</div>`).join('')}</div><div class="actions" style="justify-content:flex-end;margin-top:18px"><button type="button" class="btn" onclick="closeModal()">${t('cancel')}</button><button class="btn primary">${t('save')}</button></div></form>`;
+$('#modal').classList.remove('hidden');$('#recordForm').onsubmit=e=>{e.preventDefault();let obj=Object.fromEntries(new FormData(e.target));obj.id=crypto.randomUUID?crypto.randomUUID():String(Date.now());if(key==='debts'){obj.amount=+obj.amount||0;obj.paid=+obj.paid||0;obj.balance=Math.max(0,obj.amount-obj.paid)}['amount','qty','price','minStock','unitCost','batchLiters','salary'].forEach(k=>{if(obj[k]!==undefined)obj[k]=+obj[k]||0});db[key].push(obj);save();closeModal();render()}}
+function stockAdjust(id){let item=db.inventory.find(x=>x.id===id);if(!item)return;let v=prompt(lang==='om'?'Baay’ina jijjiirama galchi (+ dabala, - hir’isa):':'Enter stock change (+ add, - remove):','0');if(v===null)return;let n=Number(v);if(!Number.isFinite(n)||n===0||Number(item.qty||0)+n<0){alert(lang==='om'?'Lakkoofsi sirrii miti ykn kuusaan gahaa miti.':'Invalid amount or insufficient stock.');return}item.qty=Number(item.qty||0)+n;save();render()}
+function payDebt(id){let d=db.debts.find(x=>x.id===id);if(!d)return;let v=prompt(lang==='om'?'Kaffaltii haaraa mee galchi (ETB):':'Enter payment amount (ETB):');if(v===null)return;let n=Number(v);if(!Number.isFinite(n)||n<=0){alert('Invalid amount');return}d.paid=Math.min(Number(d.amount)||0,(Number(d.paid)||0)+n);d.balance=Math.max(0,(Number(d.amount)||0)-d.paid);save();render()}
+function renderAnalysis(m){let el=$('#content');let ms=db.sales.filter(x=>(x.date||'').startsWith(m)),me=db.expenses.filter(x=>(x.date||'').startsWith(m)),mp=db.production.filter(x=>(x.date||'').startsWith(m));let a=sum(ms),c=sum(me)+sum(mp),p=a-c;el.querySelector('.cards').innerHTML=`<div class="card"><label>${t('income')}</label><div class="amount positive">${money(a)}</div></div><div class="card"><label>${t('cost')}</label><div class="amount negative">${money(c)}</div></div><div class="card"><label>${t('profit')}</label><div class="amount ${p>=0?'positive':'negative'}">${money(p)}</div></div><div class="card"><label>Profit margin</label><div class="amount">${a?(p/a*100).toFixed(1):'0.0'}%</div></div>`;el.querySelector('.panel p').textContent=`Sales: ${ms.length} · Expenses: ${me.length} · Production batches: ${mp.length}`}
+function closeModal(){$('#modal').classList.add('hidden')}
+function del(key,id){if(confirm(lang==='om'?'Galmee kana haquu barbaaddaa?':'Delete this record?')){db[key]=db[key].filter(x=>x.id!==id);save();render()}}
+function backup(){let blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'});download(blob,'SIIN-backup-'+new Date().toISOString().slice(0,10)+'.json')}
+function download(blob,name){let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();URL.revokeObjectURL(a.href)}
+function exportCSV(){let rows=[['Category','Date','Name','Quantity','Amount','Paid','Balance','Notes']];Object.entries(db).forEach(([k,arr])=>arr.forEach(x=>rows.push([k,x.date||'',x.name||'',x.qty||'',x.amount||'',x.paid||'',x.balance||'',x.note||''])));let csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');download(new Blob([csv],{type:'text/csv;charset=utf-8'}),'SIIN-report.csv')}
+$('#restoreFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let d=JSON.parse(await f.text());if(!d.sales||!d.debts)throw Error();db=d;save();go('dashboard');alert('Backup restored')}catch(_){alert('Invalid backup file')}e.target.value=''};
+render();
+</script></body></html>
